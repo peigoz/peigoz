@@ -18,11 +18,6 @@
 ### 🔨 MySkills
 
 [![My Skills](https://skillicons.dev/icons?i=ai,js,ts,vue,react,nextjs,nestjs,rust,wasm,mysql,mongodb,postgres,elasticsearch,docker)](https://skillicons.dev)
-<br>
-<br>
-
-### 😘 Always up for a chat about Agents, Rust or web stuff — feel free to reach out!  
-
 
 ### 📊 LanguageMain
   
@@ -30,7 +25,10 @@
 
 ### Leetcode Stats
 ![LeetCode Stats](https://leetcard.jacoblin.cool/peigoz?theme=light&font=Arima%20Madurai&ext=contest&site=cn)
-  
+
+
+### 😘 Always up for a chat about Agents, Rust or web stuff — feel free to reach out! 
+
 <!--
 **Candane/candane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
