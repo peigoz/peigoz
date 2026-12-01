@@ -15,31 +15,21 @@
 - 🤖 Diving into AI Agents — building and exploring as I go
 - 🚀 Working toward full-stack systems that don't fall over
   
-### 🔨 Languages and Tools
+### 🔨 MySkills
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img align="left" alt="JavaScript" height ="42px" src= "./assets/javascript-original.svg"></a>
-<a href="https://vuejs.org/" target="_blank"> <img align="left" alt="Vue" height="42px" src="./assets/vue.svg"></a>
-<a href="https://reactjs.org/" target="_blank"> <img align="left" alt="React" height="42px" src="./assets/react-original.svg"></a>
-<a href="https://www.typescriptlang.org/" target="_blank"><img align="left" alt="Typescirpt" height ="42px" src="./assets/typescript-original.svg"></a>
-<a href="https://nodejs.org" target="_blank"><img align="left" alt="Node.js" height ="42px" src="https://nodejs.org/static/images/node-mascot.svg"></a>
-<a href="https://www.rust-lang.org" target="_blank"><img align="left" alt="Rust" height ="42px" src="https://rustacean.net/assets/rustacean-orig-noshadow.svg"></a>
-<a href="https://vitejs.dev/" target="_blank"><img align="left" alt="Vite" height ="42px" src="https://vitejs.dev/logo.svg"></a>
-<a href="https://webpack.js.org/" target="_blank"><img align="left" alt="Webpack" height ="42px" src="./assets/webpack.svg"></a>
-<a href="https://koajs.com/" target="_blank"><img align="left" alt="Koa" height ="42px" src="./assets/koa.svg"></a>
-<a href="https://nestjs.com/" target="_blank"><img align="left" alt="Nest.js" height ="42px" src="./assets/nest-service.svg"></a>
-<a href="https://www.mongodb.com/" target="_blank"> <img src="./assets/mongodb.svg" align="left" alt="MongoDB" height='42px'/></a>
-<a href="https://www.mysql.com/" target="_blank"> <img src="./assets/mysql-original.svg" align="left" alt="MySQL" height='42px'/></a>
-
+[![My Skills](https://skillicons.dev/icons?i=ai,js,ts,vue,react,nextjs,nestjs,rust,wasm,mysql,mongodb,postgres,elasticsearch,docker)](https://skillicons.dev)
 <br>
 <br>
 
 ### 😘 Always up for a chat about Agents, Rust or web stuff — feel free to reach out!  
 
 
-### 📊 Github Stats
+### 📊 LanguageMain
+  
+[![LanguageMain](https://helio-github-stats.vercel.app/api/top-langs?username=peigoz&layout=compact&stats_format=percentages&theme=dark&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&hide_title=true&langs_count=4)](https://nice-readme.vercel.app/top-langs)
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=peigoz&border_radius=7.5)  
-![Top Languages](https://ghstats.dev/api/langs?username=peigoz)  
+### Leetcode Stats
+![LeetCode Stats](https://leetcard.jacoblin.cool/peigoz?theme=light&font=Arima%20Madurai&ext=contest&site=cn)
   
 <!--
 **Candane/candane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
